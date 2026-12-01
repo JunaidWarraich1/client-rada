@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-11-30 20:35 UTC
+Updated: 2026-12-01 12:36 UTC
 
 ### 1. Python Backend Engineer - Uvik Software (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -249,7 +249,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 14. Security Engineer + Data Engineer - GovStar (50% Match | Remote (Unrestricted) | 27d ago)
+### 14. Security Engineer + Data Engineer - GovStar (50% Match | Remote (Unrestricted) | 28d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:nicholas.hanson@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
