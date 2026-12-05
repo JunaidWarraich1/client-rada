@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-04 19:58 UTC
+Updated: 2026-12-05 02:14 UTC
 
 ### 1. Python Backend Engineer - Uvik Software (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -21,7 +21,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 2. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 7h ago)
+### 2. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 13h ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -40,7 +40,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 3. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 6h ago)
+### 3. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 12h ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:karla.mejia@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -135,26 +135,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 8. Senior AI Product Engineer - Sluicebox (64% Match | Remote (Unrestricted) | 2d ago)
-- **Source:** Hacker News (Direct Founder)
-- **Apply URL:** https://sluicebox.ai/careers/senior-ai-product-engineer
-- **Matched Skills:** Python, PostgreSQL, React, TypeScript
-
-```
-Hi Sluicebox team,
-
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior AI Product Engineer role. With a dual background in Computer Science and Law (LLB), I pair Python, PostgreSQL, React 18, and TypeScript engineering with rigorous RBAC isolation, strict input validation, and audit-ready API architecture.
-
-You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
-
-Available immediately for remote collaboration with strong EMEA/APAC/US overlap.
-Best,
-Muhammad Junaid Warraich | j.warraich2004@gmail.com
-```
-
----
-
-### 9. SDK Engineer - Python - Supabase (56% Match | Worldwide | Active ATS)
+### 8. SDK Engineer - Python - Supabase (56% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Ashby)
 - **Apply URL:** https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372/application
 - **Matched Skills:** Python, PostgreSQL
@@ -173,7 +154,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 10. Senior Full Stack Engineer - Intrinio (50% Match | Remote (Unrestricted) | 5h ago)
+### 9. Senior Full Stack Engineer - Intrinio (50% Match | Remote (Unrestricted) | 12h ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:rcarpenter@Intrinio.com
 - **Matched Skills:** Python, PostgreSQL
@@ -192,7 +173,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 11. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 20h ago)
+### 10. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 1d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:mason@mokarranindustries.com
 - **Matched Skills:** Python
@@ -211,15 +192,15 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 12. Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) - Radar Labs (40% Match | Remote (Unrestricted) | 2d ago)
+### 11. Senior AI Product Engineer - Sluicebox (64% Match | Remote (Unrestricted) | 3d ago)
 - **Source:** Hacker News (Direct Founder)
-- **Apply URL:** https://radar.com/jobs#jobs
-- **Matched Skills:** Python, TypeScript
+- **Apply URL:** https://sluicebox.ai/careers/senior-ai-product-engineer
+- **Matched Skills:** Python, PostgreSQL, React, TypeScript
 
 ```
-Hi Radar Labs team,
+Hi Sluicebox team,
 
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) role. I specialize in production Python and TypeScript APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior AI Product Engineer role. With a dual background in Computer Science and Law (LLB), I pair Python, PostgreSQL, React 18, and TypeScript engineering with rigorous RBAC isolation, strict input validation, and audit-ready API architecture.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
@@ -230,7 +211,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 13. Software Developer Intern (Python / Full-Stack) - Nestack Technologies Pvt Ltd (56% Match | Remote (Unrestricted) | Active)
+### 12. Software Developer Intern (Python / Full-Stack) - Nestack Technologies Pvt Ltd (56% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
 - **Apply URL:** https://neilp.nestack.ai/career/internship
 - **Matched Skills:** Python, SQL
@@ -249,7 +230,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 14. Distributed Systems Testing Software Engineer, Python / Go - Canonical (40% Match | Worldwide | Active ATS)
+### 13. Distributed Systems Testing Software Engineer, Python / Go - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/2969042
 - **Matched Skills:** Python
@@ -268,7 +249,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 15. Software Engineer - Python - Container Images - Canonical (40% Match | Worldwide | Active ATS)
+### 14. Software Engineer - Python - Container Images - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/6222476
 - **Matched Skills:** Python
@@ -287,7 +268,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 16. Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics - Canonical (40% Match | Worldwide | Active ATS)
+### 15. Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/5703396
 - **Matched Skills:** Python
@@ -306,7 +287,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 17. Python Engineer - Canonical (40% Match | Worldwide | Active ATS)
+### 16. Python Engineer - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/5143074
 - **Matched Skills:** Python
@@ -325,7 +306,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 18. Python Engineer - Data Center Hardware Integration (Taipei) - Canonical (40% Match | Worldwide | Active ATS)
+### 17. Python Engineer - Data Center Hardware Integration (Taipei) - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/4536726
 - **Matched Skills:** Python
@@ -344,7 +325,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 19. Python Software Engineer, Commercial Systems - Canonical (40% Match | Worldwide | Active ATS)
+### 18. Python Software Engineer, Commercial Systems - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/6401160
 - **Matched Skills:** Python
@@ -363,7 +344,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 20. Software Engineer - Python and K8s - Canonical (40% Match | Worldwide | Active ATS)
+### 19. Software Engineer - Python and K8s - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/3752633
 - **Matched Skills:** Python
@@ -382,7 +363,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 21. Software Engineer - Python/Golang - Kubernetes - Canonical (40% Match | Worldwide | Active ATS)
+### 20. Software Engineer - Python/Golang - Kubernetes - Canonical (40% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/2928962
 - **Matched Skills:** Python
@@ -401,7 +382,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 22. Security Engineer + Data Engineer - GovStar (50% Match | Remote (Unrestricted) | 31d ago)
+### 21. Security Engineer + Data Engineer - GovStar (50% Match | Remote (Unrestricted) | 32d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:nicholas.hanson@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -420,7 +401,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 23. Founding Engineer - BuildQ (58% Match | Remote (Unrestricted) | 28d ago)
+### 22. Founding Engineer - BuildQ (58% Match | Remote (Unrestricted) | 28d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://buildq.ai/careers/founding-engineer
 - **Matched Skills:** Python, PostgreSQL, React
@@ -439,7 +420,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 24. Python Software Engineer - Ubuntu Hardware Certification Team - Canonical (40% Match | EMEA / APAC | Active ATS)
+### 23. Python Software Engineer - Ubuntu Hardware Certification Team - Canonical (40% Match | EMEA / APAC | Active ATS)
 - **Source:** Direct ATS (Greenhouse)
 - **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/3658005
 - **Matched Skills:** Python
@@ -448,6 +429,25 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 Hi Canonical team,
 
 I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Python Software Engineer - Ubuntu Hardware Certification Team role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+
+You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
+
+Available immediately for remote collaboration with strong EMEA/APAC/US overlap.
+Best,
+Muhammad Junaid Warraich | j.warraich2004@gmail.com
+```
+
+---
+
+### 24. Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) - Radar Labs (40% Match | Remote (Unrestricted) | 3d ago)
+- **Source:** Hacker News (Direct Founder)
+- **Apply URL:** https://radar.com/jobs#jobs
+- **Matched Skills:** Python, TypeScript
+
+```
+Hi Radar Labs team,
+
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) role. I specialize in production Python and TypeScript APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
