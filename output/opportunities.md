@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-05 02:14 UTC
+Updated: 2026-12-05 12:44 UTC
 
 ### 1. Python Backend Engineer - Uvik Software (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -21,7 +21,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 2. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 13h ago)
+### 2. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 1d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -40,7 +40,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 3. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 12h ago)
+### 3. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 23h ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:karla.mejia@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -116,26 +116,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 7. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 2d ago)
-- **Source:** Hacker News (Direct Founder)
-- **Apply URL:** mailto:basak@virtusan.com
-- **Matched Skills:** FastAPI, Python
-
-```
-Hi Virtusan team,
-
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior AI Engineer role. I specialize in production FastAPI and Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
-
-You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
-
-Available immediately for remote collaboration with strong EMEA/APAC/US overlap.
-Best,
-Muhammad Junaid Warraich | j.warraich2004@gmail.com
-```
-
----
-
-### 8. SDK Engineer - Python - Supabase (56% Match | Worldwide | Active ATS)
+### 7. SDK Engineer - Python - Supabase (56% Match | Worldwide | Active ATS)
 - **Source:** Direct ATS (Ashby)
 - **Apply URL:** https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372/application
 - **Matched Skills:** Python, PostgreSQL
@@ -154,7 +135,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 9. Senior Full Stack Engineer - Intrinio (50% Match | Remote (Unrestricted) | 12h ago)
+### 8. Senior Full Stack Engineer - Intrinio (50% Match | Remote (Unrestricted) | 22h ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:rcarpenter@Intrinio.com
 - **Matched Skills:** Python, PostgreSQL
@@ -173,7 +154,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 10. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 1d ago)
+### 9. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 1d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:mason@mokarranindustries.com
 - **Matched Skills:** Python
@@ -182,6 +163,25 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 Hi Mokarran Industries team,
 
 I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Part-time Python developer (numerical and reinforcement-learning code) role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+
+You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
+
+Available immediately for remote collaboration with strong EMEA/APAC/US overlap.
+Best,
+Muhammad Junaid Warraich | j.warraich2004@gmail.com
+```
+
+---
+
+### 10. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 3d ago)
+- **Source:** Hacker News (Direct Founder)
+- **Apply URL:** mailto:basak@virtusan.com
+- **Matched Skills:** FastAPI, Python
+
+```
+Hi Virtusan team,
+
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior AI Engineer role. I specialize in production FastAPI and Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
