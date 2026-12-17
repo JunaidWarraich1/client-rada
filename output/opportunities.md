@@ -1,8 +1,8 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-17 17:23 UTC
+Updated: 2026-12-17 23:13 UTC
 
-### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 14d ago)
+### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 15d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:josh.holloway@huq.io
 - **Matched Skills:** FastAPI, Python, PostgreSQL, React, TypeScript
