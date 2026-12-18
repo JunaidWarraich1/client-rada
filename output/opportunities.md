@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-18 02:55 UTC
+Updated: 2026-12-18 10:08 UTC
 
 ### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 15d ago)
 - **Source:** Hacker News (Direct Founder)
@@ -363,7 +363,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 20. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 15d ago)
+### 20. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 16d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:basak@virtusan.com
 - **Matched Skills:** FastAPI, Python
