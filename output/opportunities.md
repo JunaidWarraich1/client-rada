@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-19 09:42 UTC
+Updated: 2026-12-19 16:08 UTC
 
 ### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 16d ago)
 - **Source:** Hacker News (Direct Founder)
@@ -97,7 +97,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 6. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 14d ago)
+### 6. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 15d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -116,15 +116,15 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 7. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 14d ago)
-- **Source:** Hacker News (Direct Founder)
-- **Apply URL:** mailto:karla.mejia@govstar.us
-- **Matched Skills:** Python, PostgreSQL, Docker
+### 7. Software Developer Intern (Python / Full-Stack) - Nestack Technologies Pvt Ltd (56% Match | Remote (Unrestricted) | Active)
+- **Source:** Python.org Official Board
+- **Apply URL:** https://neilp.nestack.ai/career/internship
+- **Matched Skills:** Python, SQL
 
 ```
-Hi GovStar team,
+Hi Nestack Technologies Pvt Ltd team,
 
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Data Engineer + Database Management Administrator role. With a dual background in Computer Science and Law (LLB), I pair Python, PostgreSQL, and Docker engineering with rigorous RBAC isolation, strict input validation, and audit-ready API architecture.
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Software Developer Intern (Python / Full-Stack) role. I specialize in production Python and PostgreSQL APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
@@ -135,15 +135,15 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 8. Software Developer Intern (Python / Full-Stack) - Nestack Technologies Pvt Ltd (56% Match | Remote (Unrestricted) | Active)
-- **Source:** Python.org Official Board
-- **Apply URL:** https://neilp.nestack.ai/career/internship
-- **Matched Skills:** Python, SQL
+### 8. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 15d ago)
+- **Source:** Hacker News (Direct Founder)
+- **Apply URL:** mailto:karla.mejia@govstar.us
+- **Matched Skills:** Python, PostgreSQL, Docker
 
 ```
-Hi Nestack Technologies Pvt Ltd team,
+Hi GovStar team,
 
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Software Developer Intern (Python / Full-Stack) role. I specialize in production Python and PostgreSQL APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Data Engineer + Database Management Administrator role. With a dual background in Computer Science and Law (LLB), I pair Python, PostgreSQL, and Docker engineering with rigorous RBAC isolation, strict input validation, and audit-ready API architecture.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
@@ -306,7 +306,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 17. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 16d ago)
+### 17. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 17d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:ks@triviumchina.com
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -344,7 +344,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 19. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 16d ago)
+### 19. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 17d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:basak@virtusan.com
 - **Matched Skills:** FastAPI, Python
