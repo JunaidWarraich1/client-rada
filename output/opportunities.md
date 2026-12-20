@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-19 22:37 UTC
+Updated: 2026-12-20 02:35 UTC
 
 ### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 17d ago)
 - **Source:** Hacker News (Direct Founder)
@@ -401,15 +401,15 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 22. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 15d ago)
-- **Source:** Hacker News (Direct Founder)
-- **Apply URL:** mailto:mason@mokarranindustries.com
+### 22. Senior Software Engineer - Python/Golang - Kubernetes - Canonical (40% Match | Worldwide | Active ATS)
+- **Source:** Direct ATS (Greenhouse)
+- **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/7774649
 - **Matched Skills:** Python
 
 ```
-Hi Mokarran Industries team,
+Hi Canonical team,
 
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Part-time Python developer (numerical and reinforcement-learning code) role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior Software Engineer - Python/Golang - Kubernetes role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
@@ -420,15 +420,15 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 23. Senior Software Engineer - Python/Golang - Kubernetes - Canonical (40% Match | Worldwide | Active ATS)
-- **Source:** Direct ATS (Greenhouse)
-- **Apply URL:** https://job-boards.greenhouse.io/canonical/jobs/7774649
+### 23. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 16d ago)
+- **Source:** Hacker News (Direct Founder)
+- **Apply URL:** mailto:mason@mokarranindustries.com
 - **Matched Skills:** Python
 
 ```
-Hi Canonical team,
+Hi Mokarran Industries team,
 
-I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Senior Software Engineer - Python/Golang - Kubernetes role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
+I'm Muhammad Junaid Warraich, a Full-Stack & Backend Systems Engineer (ex-Enigmatix) applying for the Part-time Python developer (numerical and reinforcement-learning code) role. I specialize in production Python APIs that power asynchronous AI workflows, structured JSON validation, and low-latency streaming services.
 
 You can inspect my live production system (WorkFlow Pro: https://workflow-pro-ebon.vercel.app/) and portfolio (https://myportfolio-seven-eta-43.vercel.app/) or code on GitHub (https://github.com/JunaidWarraich1).
 
