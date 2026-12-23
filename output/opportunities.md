@@ -1,8 +1,8 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-23 11:00 UTC
+Updated: 2026-12-23 18:19 UTC
 
-### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 20d ago)
+### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 21d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:josh.holloway@huq.io
 - **Matched Skills:** FastAPI, Python, PostgreSQL, React, TypeScript
@@ -97,7 +97,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 6. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 8d ago)
+### 6. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 9d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:gontoregames@gmail.com
 - **Matched Skills:** Python, PostgreSQL, TypeScript
@@ -116,7 +116,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 7. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 18d ago)
+### 7. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 19d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -306,7 +306,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 17. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 18d ago)
+### 17. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 19d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:karla.mejia@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -325,7 +325,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 18. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 20d ago)
+### 18. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 21d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:ks@triviumchina.com
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -458,7 +458,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 25. Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) - AI Sound Lab (4M music producers) (46% Match | Remote (Unrestricted) | 16d ago)
+### 25. Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) - AI Sound Lab (4M music producers) (46% Match | Remote (Unrestricted) | 17d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:jamesdohn@protonmail.com
 - **Matched Skills:** PostgreSQL, React, TypeScript
