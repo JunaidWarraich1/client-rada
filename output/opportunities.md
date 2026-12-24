@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-23 23:53 UTC
+Updated: 2026-12-24 03:52 UTC
 
 ### 1. Software Engineer - Startup Team (92% Match | EMEA / APAC | 21d ago)
 - **Source:** Hacker News (Direct Founder)
