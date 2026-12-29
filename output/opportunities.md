@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-29 00:19 UTC
+Updated: 2026-12-29 11:47 UTC
 
 ### 1. Backend Engineer, Data Pipelines - Adanos Software GmbH (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -344,7 +344,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 19. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 26d ago)
+### 19. Senior AI Engineer - Virtusan (54% Match | Remote (Unrestricted) | 27d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:basak@virtusan.com
 - **Matched Skills:** FastAPI, Python
