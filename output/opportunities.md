@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2026-12-31 11:42 UTC
+Updated: 2026-12-31 19:09 UTC
 
 ### 1. Backend Engineer, Data Pipelines - Adanos Software GmbH (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -78,7 +78,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 5. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 16d ago)
+### 5. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 17d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:gontoregames@gmail.com
 - **Matched Skills:** Python, PostgreSQL, TypeScript
@@ -97,7 +97,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 6. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 26d ago)
+### 6. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 27d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -287,7 +287,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 16. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 26d ago)
+### 16. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 27d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:karla.mejia@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -306,7 +306,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 17. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 28d ago)
+### 17. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 29d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:ks@triviumchina.com
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -439,7 +439,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 24. Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) - AI Sound Lab (4M music producers) (46% Match | Remote (Unrestricted) | 24d ago)
+### 24. Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) - AI Sound Lab (4M music producers) (46% Match | Remote (Unrestricted) | 25d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:jamesdohn@protonmail.com
 - **Matched Skills:** PostgreSQL, React, TypeScript
