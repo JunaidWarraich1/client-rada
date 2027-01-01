@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2027-01-01 11:55 UTC
+Updated: 2027-01-01 19:12 UTC
 
 ### 1. Backend Engineer, Data Pipelines - Adanos Software GmbH (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -78,7 +78,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 5. KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH (54% Match | Remote (Unrestricted) | 2h ago)
+### 5. KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH (54% Match | Remote (Unrestricted) | 5h ago)
 - **Source:** Arbeitnow Remote
 - **Apply URL:** https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040
 - **Matched Skills:** Python, TypeScript
@@ -97,7 +97,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 6. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 17d ago)
+### 6. offensive security / red team engineer (full-time or fractional) - half radiation llc (48% Match | Worldwide | 18d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:gontoregames@gmail.com
 - **Matched Skills:** Python, PostgreSQL, TypeScript
@@ -116,7 +116,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 7. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 27d ago)
+### 7. Backend Software Engineer - Enveritas (YC S18, non-profit) (58% Match | Worldwide | 28d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** https://enveritas.org/jobs/
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -306,7 +306,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 17. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 27d ago)
+### 17. Data Engineer + Database Management Administrator - GovStar (50% Match | Remote (Unrestricted) | 28d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:karla.mejia@govstar.us
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -325,7 +325,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 18. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 29d ago)
+### 18. Senior Full Stack Developer – Data Systems and Services - Trivium China (58% Match | Remote (Unrestricted) | 30d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:ks@triviumchina.com
 - **Matched Skills:** Python, PostgreSQL, Docker
@@ -344,7 +344,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 19. Senior Full-Stack Engineer (TypeScript) - OneYBT (38% Match | EMEA / APAC | 14h ago)
+### 19. Senior Full-Stack Engineer (TypeScript) - OneYBT (38% Match | EMEA / APAC | 21h ago)
 - **Source:** Direct Employer (WorkingNomads)
 - **Apply URL:** https://www.workingnomads.com/jobs/senior-full-stack-engineer-typescript-oneybt
 - **Matched Skills:** SQL, React, TypeScript
