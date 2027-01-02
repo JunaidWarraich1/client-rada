@@ -1,6 +1,6 @@
 # Client Radar: Direct Remote Opportunities
 
-Updated: 2027-01-01 19:12 UTC
+Updated: 2027-01-02 00:57 UTC
 
 ### 1. Backend Engineer, Data Pipelines - Adanos Software GmbH (100% Match | Remote (Unrestricted) | Active)
 - **Source:** Python.org Official Board
@@ -78,7 +78,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 5. KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH (54% Match | Remote (Unrestricted) | 5h ago)
+### 5. KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH (54% Match | Remote (Unrestricted) | 10h ago)
 - **Source:** Arbeitnow Remote
 - **Apply URL:** https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040
 - **Matched Skills:** Python, TypeScript
@@ -344,7 +344,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 19. Senior Full-Stack Engineer (TypeScript) - OneYBT (38% Match | EMEA / APAC | 21h ago)
+### 19. Senior Full-Stack Engineer (TypeScript) - OneYBT (38% Match | EMEA / APAC | 1d ago)
 - **Source:** Direct Employer (WorkingNomads)
 - **Apply URL:** https://www.workingnomads.com/jobs/senior-full-stack-engineer-typescript-oneybt
 - **Matched Skills:** SQL, React, TypeScript
@@ -439,7 +439,7 @@ Muhammad Junaid Warraich | j.warraich2004@gmail.com
 
 ---
 
-### 24. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 28d ago)
+### 24. Part-time Python developer (numerical and reinforcement-learning code) - Mokarran Industries (40% Match | Remote (Unrestricted) | 29d ago)
 - **Source:** Hacker News (Direct Founder)
 - **Apply URL:** mailto:mason@mokarranindustries.com
 - **Matched Skills:** Python
